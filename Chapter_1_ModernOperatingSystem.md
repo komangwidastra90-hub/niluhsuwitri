@@ -43,3 +43,4 @@ Sistem operasi dirancang untuk berbagai lingkungan komputasi. Beberapa yang utam
 
 ## 1.12 Source Code dan Open Source
 Banyak sistem operasi modern (seperti Linux, Android, dan BSD) yang bersifat *Open Source*, di mana kode sumbernya (source code) tersedia secara publik. Ini memungkinkan komunitas untuk memodifikasi, meningkatkan, dan mendistribusikan ulang sistem tersebut.
+
